@@ -75,6 +75,6 @@ Each task must include the following fields:
 * [x] User module
 * [x] Task module
 * [x] Database integration
-* [ ] API documentation (optional)
+* [x] API documentation (optional)
 * [x] Environment configuration
 * [x] README with setup instructions

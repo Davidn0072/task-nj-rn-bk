@@ -170,6 +170,17 @@ Update a task (partial update supported).
 
 Delete a task (only if it belongs to the user).
 
+## API Documentation (Swagger)
+
+With the server running:
+
+**http://localhost:3000/api**
+
+1. Call `POST /auth/login` or `POST /auth/register` to get `accessToken`
+2. Click **Authorize** in Swagger UI
+3. Enter: `Bearer <your-accessToken>`
+4. Test protected `/tasks` endpoints
+
 ## Scripts
 
 | Command            | Description              |
