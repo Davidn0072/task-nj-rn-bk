@@ -38,28 +38,28 @@ Implement full CRUD functionality for tasks.
 
 Each task must include the following fields:
 
-* [ ] ID
-* [ ] User ID
-* [ ] Title
-* [ ] Description
-* [ ] Status (`Todo`, `In Progress`, `Done`)
-* [ ] Due Date
-* [ ] Created At
+* [x] ID
+* [x] User ID
+* [x] Title
+* [x] Description
+* [x] Status (`Todo`, `In Progress`, `Done`)
+* [x] Due Date
+* [x] Created At
 
 #### CRUD Operations
 
-* [ ] Create Task
-* [ ] Get All Tasks
-* [ ] Get Single Task
-* [ ] Update Task
-* [ ] Delete Task
+* [x] Create Task
+* [x] Get All Tasks
+* [x] Get Single Task
+* [x] Update Task
+* [x] Delete Task
 
 ### Authorization
 
-* [ ] Users can view only their own tasks.
-* [ ] Users can edit only their own tasks.
-* [ ] Users can delete only their own tasks.
-* [ ] Ensure proper ownership validation on all task operations.
+* [x] Users can view only their own tasks.
+* [x] Users can edit only their own tasks.
+* [x] Users can delete only their own tasks.
+* [x] Ensure proper ownership validation on all task operations.
 
 ### General Requirements
 
@@ -73,7 +73,7 @@ Each task must include the following fields:
 
 * [x] Authentication module
 * [x] User module
-* [ ] Task module
+* [x] Task module
 * [x] Database integration
 * [ ] API documentation (optional)
 * [x] Environment configuration

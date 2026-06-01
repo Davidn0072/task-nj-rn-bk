@@ -9,6 +9,12 @@ REST API for user authentication and task management, built with **NestJS**, **T
 - Protected routes via JWT guard
 - Request payload validation
 
+## Phase 2 — Task Management
+
+- Full CRUD for tasks
+- Task ownership: users can only access their own tasks
+- Task status: `Todo`, `In Progress`, `Done`
+
 ### User Entity
 
 | Field      | Type     |
@@ -125,6 +131,44 @@ Login with existing credentials.
 ### GET `/auth/me`
 
 Get the current authenticated user. Requires `Authorization: Bearer <token>` header.
+
+## API Endpoints (Phase 2 — Tasks)
+
+All task endpoints require `Authorization: Bearer <token>`.
+
+### POST `/tasks`
+
+Create a task.
+
+**Body:**
+```json
+{
+  "title": "My task",
+  "description": "Task details",
+  "status": "Todo",
+  "dueDate": "2026-12-31"
+}
+```
+
+`status` and `dueDate` are optional. Status values: `Todo`, `In Progress`, `Done`.
+
+### GET `/tasks`
+
+Get all tasks for the authenticated user.
+
+### GET `/tasks/:id`
+
+Get a single task by ID (only if it belongs to the user).
+
+### PATCH `/tasks/:id`
+
+Update a task (partial update supported).
+
+**Body:** any of `title`, `description`, `status`, `dueDate` (set `dueDate` to `null` to clear).
+
+### DELETE `/tasks/:id`
+
+Delete a task (only if it belongs to the user).
 
 ## Scripts
 
